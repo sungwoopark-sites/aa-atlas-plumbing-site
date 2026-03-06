@@ -1,0 +1,25 @@
+{
+  "business_name": "AA Atlas Plumbing, Heating & Air",
+  "phone": "(714) 970-5885",
+  "email": null,
+  "address": "17120 Marda Avenue, Yorba Linda, CA 92886",
+  "license": "CSLB-739971 C20 & C36",
+  "in_business_since": "1989",
+  "tagline": "Family-owned and operated since 1989",
+  "services_plumbing": ["Drain Cleaning", "Camera Inspections", "Hydro-Jetting", "Trenchless Sewer Pipe Repair", "Leak Detection & Repair", "Rerouting", "Pipe Repair", "Water Heater Repair/Installation", "Tankless Water Heaters", "Toilet, Faucet, Garbage Disposal, Shower Valve Services"],
+  "services_heating": ["Furnace Repair", "Furnace Installation", "Furnace Maintenance", "Hydronic Heating", "Heat Pumps", "Ductless Units"],
+  "services_cooling": ["AC Repair", "AC Installation", "AC Maintenance", "AC Replacement", "Duct Cleaning", "Duct Repair", "Duct Replacement", "Duct Sealing", "Attic Fans"],
+  "service_areas": ["Yorba Linda", "Anaheim Hills", "Anaheim", "Placentia", "Brea", "Fullerton", "Orange", "Tustin", "Santa Ana"],
+  "testimonials": [
+    {
+      "text": "They are pleasant to deal with, friendly and affordable.",
+      "context": "Slab leak customer"
+    },
+    {
+      "text": "Great experience...very smart, genuine and came across very honest.",
+      "context": "Furnace/heater customer"
+    }
+  ],
+  "images_downloaded": ["assets/images/logo.png", "assets/images/logo.webp", "assets/images/hero.webp", "assets/images/bg.webp"],
+  "scraping_notes": "No email on original site. Hours not listed. Two brief testimonials found. License number extracted."
+}
